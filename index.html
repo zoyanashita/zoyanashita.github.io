@@ -97,7 +97,7 @@
                         matters.
                     </p>
                     <p>
-                        That question came from the space between my two majors: a project I expected to be a
+                        My research originates from the space between my two majors: a project I expected to be a
                         straightforward reconstruction photobooth instead showed me where human and machine perception
                         diverge. I plan to pursue a PhD to follow it fully, and to keep widening access to
                         creative-technical work, through cheaper capture tools and by mentoring students entering the
@@ -111,7 +111,6 @@
                         <li>Human perception</li>
                         <li>3D reconstruction</li>
                         <li>Representation learning</li>
-                        <li>Computational imaging</li>
                     </ul>
                     <!-- SKILLS (hidden for now)
                     <h3 class="about__subhead">Skills</h3>
@@ -155,10 +154,6 @@
                         <li>
                             <strong>Independent Researcher</strong>
                             Iceberg 3D reconstruction, with Prof. Cy Keener
-                        </li>
-                        <li>
-                            <strong>Undergraduate Research Assistant</strong>
-                            Protein structure representation learning, FAIR Lab, with Dr. Fardina F. Alam
                         </li>
                         <li>
                             <strong>Peer Advisor</strong>
@@ -207,6 +202,139 @@
                         <div class="splide__track">
                             <ul class="splide__list">
 
+
+                                <!-- Embodied Dynamics Lab -->
+                                <li class="splide__slide">
+                                    <article class="project">
+                                        <div class="project__media">
+                                            <img src="assets/images/EMD.jpeg" alt="Embodied Dynamics Lab photo"
+                                                loading="lazy">
+                                        </div>
+                                        <div class="project__body">
+                                            <p class="project__context">Undergraduate research assistant, advised by Dr.
+                                                Jun Nishida</p>
+                                            <h3 class="project__title"><a href="https://emd.cs.umd.edu/" target="_blank" rel="noopener">Embodied Dynamics Laboratory</a></h3>
+                                            <p class="project__summary">The EmD Lab engineers on-body interfaces that
+                                                change how people perceive, learn, and share physical skills. I work on
+                                                three of its human-subjects studies.</p>
+                                            <dl class="project__facts">
+                                                <div>
+                                                    <dt>My role</dt>
+                                                    <dd>I build study software and experimental conditions in Unity (C#)
+                                                        for Meta Quest 3, including a blur-based view-filtering effect
+                                                        grounded in visual-attention research. I also fabricate study
+                                                        hardware in Autodesk Fusion, set up and pilot-test studies, run
+                                                        participant sessions, and help annotate and analyze the data.
+                                                    </dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Wearable perception study</dt>
+                                                    <dd>A study of wearable displays that change what the wearer sees
+                                                        during a task, measured through physiological sensing and
+                                                        self-report.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Embodied skill study</dt>
+                                                    <dd>A study in preparation on how wearable sensing (eye, head, and
+                                                        wrist tracking) captures hesitation during skilled physical
+                                                        tasks.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Gaze interface study</dt>
+                                                    <dd>Model segmentation for device fabrication in Autodesk Fusion.
+                                                    </dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Tools</dt>
+                                                    <dd>Unity, C#, Meta Quest 3, Autodesk Fusion, eye tracking,
+                                                        physiological sensing (heart-rate variability, skin conductance)
+                                                    </dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Timeline</dt>
+                                                    <dd>August 2026 to present</dd>
+                                                </div>
+                                            </dl>
+                                            <ul class="project__links">
+                                                <li><a href="https://emd.cs.umd.edu/" target="_blank" rel="noopener">Lab website</a></li>
+                                            </ul>
+                                        </div>
+                                    </article>
+                                </li>
+
+
+                                <!-- Cy Keener: iceberg reconstruction -->
+                                <li class="splide__slide">
+                                    <article class="project">
+                                        <div class="project__media">
+                                            <img src="assets/images/iceberg.jpeg"
+                                                alt="Placeholder for iceberg reconstruction image" loading="lazy">
+                                        </div>
+                                        <div class="project__body">
+                                            <p class="project__lens">Fundamentals</p>
+                                            <p class="project__context">Independent undergraduate research, advised by
+                                                Prof. Cy Keener</p>
+                                            <h3 class="project__title">Iceberg 3D reconstruction</h3>
+                                            <p class="project__summary">A feasibility study testing whether camera
+                                                imagery and sonar data that vessels already collect can support 3D
+                                                reconstruction of floating icebergs, without a dedicated capture
+                                                campaign.</p>
+                                            <div class="project__pipeline" role="group"
+                                                aria-label="How the iceberg reconstruction works">
+                                                <div class="pipeline__lane">
+                                                    <span class="pipeline__label">Imagery</span>
+                                                    <ol class="pipeline__steps">
+                                                        <li>Vessel camera footage</li>
+                                                        <li>Preprocessing</li>
+                                                        <li>Photogrammetry and NeRF</li>
+                                                    </ol>
+                                                </div>
+                                                <div class="pipeline__lane">
+                                                    <span class="pipeline__label">Sonar</span>
+                                                    <ol class="pipeline__steps">
+                                                        <li>Sonar data</li>
+                                                        <li>Preprocessing</li>
+                                                        <li>Alignment with imagery</li>
+                                                    </ol>
+                                                </div>
+                                            </div>
+                                            <dl class="project__facts">
+                                                <div>
+                                                    <dt>Research question</dt>
+                                                    <dd>Can imagery and sonar that vessels already collect support 3D
+                                                        reconstruction of floating icebergs?</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Fundamentals</dt>
+                                                    <dd>Preprocessing and aligning the camera and sonar data: the
+                                                        groundwork every reconstruction method here depends on.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Approach</dt>
+                                                    <dd>I am reproducing a vessel-based underwater photogrammetry
+                                                        approach, and extending prior neural radiance field (NeRF) work
+                                                        on Arctic ice reconstruction.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>My role</dt>
+                                                    <dd>Independent researcher, advised by Prof. Cy Keener.</dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Tools</dt>
+                                                    <dd>Photogrammetry, neural radiance fields, camera and sonar data
+                                                    </dd>
+                                                </div>
+                                                <div>
+                                                    <dt>Timeline</dt>
+                                                    <dd>September 2026 to present</dd>
+                                                </div>
+                                            </dl>
+                                            <p class="project__status">In progress.</p>
+                                        </div>
+                                    </article>
+                                </li>
+
+
                                 <!-- PACE satellite plankton project -->
                                 <li class="splide__slide">
                                     <article class="project">
@@ -251,73 +379,18 @@
                                                 </div>
                                                 <div>
                                                     <dt>Timeline</dt>
-                                                    <dd>January to September 2026</dd>
+                                                    <dd>January to October 2026</dd>
                                                 </div>
                                             </dl>
                                             <p class="project__status">First-author paper accepted to IEEE BigData 2026
                                                 Undergraduate and REU Consortium; <b>Best Paper Honorable Mention</b>.</p>
-                                        </div>
-                                    </article>
-                                </li>
-
-                                <!-- Embodied Dynamics Lab -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/EMD.jpeg" alt="Embodied Dynamics Lab photo"
-                                                loading="lazy">
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__context">Undergraduate research assistant, advised by Dr.
-                                                Jun Nishida</p>
-                                            <h3 class="project__title">Embodied Dynamics Laboratory</h3>
-                                            <p class="project__summary">The EmD Lab engineers on-body interfaces that
-                                                change how people perceive, learn, and share physical skills. I work on
-                                                three of its human-subjects studies.</p>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>I build study software and experimental conditions in Unity (C#)
-                                                        for Meta Quest 3, including a blur-based view-filtering effect
-                                                        grounded in visual-attention research. I also fabricate study
-                                                        hardware in Autodesk Fusion, set up and pilot-test studies, run
-                                                        participant sessions, and help annotate and analyze the data.
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Wearable perception study</dt>
-                                                    <dd>A study of wearable displays that change what the wearer sees
-                                                        during a task, measured through physiological sensing and
-                                                        self-report.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Embodied skill study</dt>
-                                                    <dd>A study in preparation on how wearable sensing (eye, head, and
-                                                        wrist tracking) captures hesitation during skilled physical
-                                                        tasks.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Gaze interface study</dt>
-                                                    <dd>Model segmentation for device fabrication in Autodesk Fusion.
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Unity, C#, Meta Quest 3, Autodesk Fusion, eye tracking,
-                                                        physiological sensing (heart-rate variability, skin conductance)
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>August 2026 to present</dd>
-                                                </div>
-                                            </dl>
                                             <ul class="project__links">
-                                                <li><a href="https://emd.cs.umd.edu/">Lab Website</a></li>
+                                                <li><a href="https://lnkd.in/p/gk5tK9JP" target="_blank" rel="noopener">Award announcement</a></li>
                                             </ul>
                                         </div>
                                     </article>
                                 </li>
+
 
                                 <!-- Protein representation learning (FAIR Lab) -->
                                 <li class="splide__slide">
@@ -359,7 +432,7 @@
                                                 </div>
                                                 <div>
                                                     <dt>Timeline</dt>
-                                                    <dd>September 2025 to present</dd>
+                                                    <dd>September 2025 to October 2026</dd>
                                                 </div>
                                             </dl>
                                             <p class="project__status">Co-first author on two papers accepted to CSBW
@@ -367,6 +440,7 @@
                                         </div>
                                     </article>
                                 </li>
+
 
                                 <!-- Zephora (Technica 2026) -->
                                 <li class="splide__slide">
@@ -448,76 +522,6 @@
                                     </article>
                                 </li>
 
-                                <!-- Cy Keener: iceberg reconstruction -->
-                                <li class="splide__slide">
-                                    <article class="project">
-                                        <div class="project__media">
-                                            <img src="assets/images/iceberg.jpeg"
-                                                alt="Placeholder for iceberg reconstruction image" loading="lazy">
-                                        </div>
-                                        <div class="project__body">
-                                            <p class="project__lens">Fundamentals</p>
-                                            <p class="project__context">Independent undergraduate research, advised by
-                                                Prof. Cy Keener</p>
-                                            <h3 class="project__title">Iceberg 3D reconstruction</h3>
-                                            <p class="project__summary">A feasibility study testing whether camera
-                                                imagery and sonar data that vessels already collect can support 3D
-                                                reconstruction of floating icebergs, without a dedicated capture
-                                                campaign.</p>
-                                            <div class="project__pipeline" role="group"
-                                                aria-label="How the iceberg reconstruction works">
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Imagery</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Vessel camera footage</li>
-                                                        <li>Preprocessing</li>
-                                                        <li>Photogrammetry and NeRF</li>
-                                                    </ol>
-                                                </div>
-                                                <div class="pipeline__lane">
-                                                    <span class="pipeline__label">Sonar</span>
-                                                    <ol class="pipeline__steps">
-                                                        <li>Sonar data</li>
-                                                        <li>Preprocessing</li>
-                                                        <li>Alignment with imagery</li>
-                                                    </ol>
-                                                </div>
-                                            </div>
-                                            <dl class="project__facts">
-                                                <div>
-                                                    <dt>Research question</dt>
-                                                    <dd>Can imagery and sonar that vessels already collect support 3D
-                                                        reconstruction of floating icebergs?</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Fundamentals</dt>
-                                                    <dd>Preprocessing and aligning the camera and sonar data: the
-                                                        groundwork every reconstruction method here depends on.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Approach</dt>
-                                                    <dd>I am reproducing a vessel-based underwater photogrammetry
-                                                        approach, and extending prior neural radiance field (NeRF) work
-                                                        on Arctic ice reconstruction.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>My role</dt>
-                                                    <dd>Independent researcher, advised by Prof. Cy Keener.</dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Tools</dt>
-                                                    <dd>Photogrammetry, neural radiance fields, camera and sonar data
-                                                    </dd>
-                                                </div>
-                                                <div>
-                                                    <dt>Timeline</dt>
-                                                    <dd>September 2026 to present</dd>
-                                                </div>
-                                            </dl>
-                                            <p class="project__status">In progress.</p>
-                                        </div>
-                                    </article>
-                                </li>
 
                                 <!-- FDA internship (keep general)
                                 <li class="splide__slide">
@@ -599,13 +603,12 @@
                         <div class="splide__track">
                             <ul class="splide__list">
 
-                                <!-- VGGT Photobooth (image loads from the project page; to host it here,
-                                     save img/exhibit.jpeg into assets/images/ and change the src) -->
+                                <!-- VGGT Photobooth -->
                                 <li class="splide__slide">
                                     <article class="project">
                                         <div class="project__media">
                                             <img class="is-figure" src="assets/images/cloud.png"
-                                                alt="VGGT Photobooth on a vertical display in the Immersive Media Design hallway"
+                                                alt="Point cloud reconstruction of a visitor from the VGGT Photobooth"
                                                 loading="lazy">
                                         </div>
                                         <div class="project__body">
@@ -678,9 +681,13 @@
                                 <li class="splide__slide">
                                     <article class="project">
                                         <div class="project__media">
-                                            <img class="is-figure" src="assets/images/memento.jpeg"
-                                                alt="Reconstructed portrait of me and my collaborator Abdul Rahem, from the Memento of Self photobooth"
-                                                loading="lazy">
+                                            <a class="video-thumb" href="https://www.youtube.com/watch?v=CquQ9Ioq-lQ"
+                                                target="_blank" rel="noopener" data-title="Memento of Self: project showcase">
+                                                <img class="is-figure" src="assets/images/memento.jpeg"
+                                                    alt="Memento of Self: project showcase video"
+                                                    loading="lazy">
+                                                <span class="video-thumb__play">Play video</span>
+                                            </a>
                                         </div>
                                         <div class="project__body">
                                             <p class="project__lens">Creative direction</p>
@@ -737,6 +744,12 @@
                                                     <dd>Summer 2026</dd>
                                                 </div>
                                             </dl>
+                                            <p class="project__status">Featured in a project showcase video, with an
+                                                interview and live demo, on the Immersive Media Design YouTube channel.</p>
+                                            <ul class="project__links">
+                                                <li><a href="https://www.youtube.com/watch?v=CquQ9Ioq-lQ" target="_blank" rel="noopener">Watch the
+                                                        showcase video</a></li>
+                                            </ul>
                                         </div>
                                     </article>
                                 </li>
@@ -947,26 +960,8 @@
                         <ul class="splide__list">
                             <li class="splide__slide">
                                 <article class="initiative">
-                                    <p class="initiative__role">Co-president, April 2026 to present</p>
-                                    <h3 class="initiative__title">IMMERSE</h3>
-                                    <p class="initiative__sub">Immersive Media Makers Exploring Reality, Simulation, and
-                                        Experience</p>
-                                    <p class="initiative__summary">I turned a departmental advisory board into an
-                                        independent student organization for art and technology, building it from the
-                                        ground up.</p>
-                                    <ul class="initiative__points">
-                                        <li>Wrote its constitution and leadership structure</li>
-                                        <li>Secured <strong>$1,000</strong> to launch flagship events</li>
-                                        <li>Built a <strong>100+</strong> member community, averaging
-                                            <strong>40+</strong> per event
-                                        </li>
-                                    </ul>
-                                </article>
-                            </li>
-                            <li class="splide__slide">
-                                <article class="initiative">
                                     <p class="initiative__role">Peer advisor, July 2026 to present</p>
-                                    <h3 class="initiative__title">IMD Advising</h3>
+                                    <h3 class="initiative__title"><a href="https://imd.umd.edu/" target="_blank" rel="noopener">IMD Advising</a></h3>
                                     <p class="initiative__sub">Immersive Media Design Undergraduate Administrative
                                         Services</p>
                                     <p class="initiative__summary">As the department's only peer advisor, I'm often the
@@ -980,8 +975,29 @@
                             </li>
                             <li class="splide__slide">
                                 <article class="initiative">
+                                    <p class="initiative__role">Co-president, April 2026 to present</p>
+                                    <h3 class="initiative__title"><a href="https://umd-immerse.com/" target="_blank" rel="noopener">IMMERSE</a></h3>
+                                    <p class="initiative__sub">Immersive Media Makers Exploring Reality, Simulation, and
+                                        Experience</p>
+                                    <p class="initiative__summary">I turned a departmental advisory board into an
+                                        independent student organization for art and technology, building it from the
+                                        ground up.</p>
+                                    <ul class="initiative__points">
+                                        <li>Wrote its constitution and leadership structure</li>
+                                        <li>Secured <strong>$1,000</strong> to launch flagship events</li>
+                                        <li>Built a <strong>100+</strong> member community, averaging
+                                            <strong>40+</strong> per event
+                                        </li>
+                                    </ul>
+                                    <p class="initiative__press">Featured in <a href="https://dbknews.com/2026/12/04/immerse-gdc-scratch-coding/" target="_blank" rel="noopener"><cite>The
+                                                Diamondback</cite></a>, shared by <a href="https://www.instagram.com/p/Dg0mDS4sUi8/" target="_blank" rel="noopener">UMD Computer
+                                            Science</a></p>
+                                </article>
+                            </li>
+                            <li class="splide__slide">
+                                <article class="initiative">
                                     <p class="initiative__role">Co-Director of Design, June 2025 to present</p>
-                                    <h3 class="initiative__title">AWC</h3>
+                                    <h3 class="initiative__title"><a href="https://awc-umd.github.io/" target="_blank" rel="noopener">AWC</a></h3>
                                     <p class="initiative__sub">Association for Women in Computing at UMD</p>
                                     <p class="initiative__summary">I set the direction for AWC's visual identity and
                                         lead the design team that carries it out.</p>
@@ -1022,17 +1038,17 @@
                         <h3 class="recognition__head">Papers <span class="recognition__count">3</span></h3>
                         <ul class="recognition__list">
                             <li class="rec">
-                                <h4 class="rec__title">CoVaFold: Towards Transferable Protein Representations through
-                                    Contractive Variational Learning</h4>
-                                <p class="rec__meta">P. Vallabhaneni*, A. Tare*, <b>Z. Rahman*</b>, E. Muragaki, F. F.
-                                    Alam</p><span class="rec__status">CSBW 2026, co-located with IEEE BIBM 2026 · Best Paper Award</span>
-                            </li>
-                            <li class="rec">
                                 <h4 class="rec__title">Estimating IFCB-Derived Aggregate Biovolume Density from PACE
                                     Hyperspectral Reflectance with Limited Matchups</h4>
                                 <p class="rec__meta"><b>Z. Rahman</b>, A. R. Ariff, M. Lee</p><span
                                     class="rec__status">IEEE BigData 2026 Undergraduate and REU Consortium · Best Paper
-                                    Honorable Mention</span>
+                                    Honorable Mention · <a href="https://lnkd.in/p/gk5tK9JP" target="_blank" rel="noopener">announcement</a></span>
+                            </li>
+                            <li class="rec">
+                                <h4 class="rec__title">CoVaFold: Towards Transferable Protein Representations through
+                                    Contractive Variational Learning</h4>
+                                <p class="rec__meta">P. Vallabhaneni*, A. Tare*, <b>Z. Rahman*</b>, E. Muragaki, F. F.
+                                    Alam</p><span class="rec__status">CSBW 2026, co-located with IEEE BIBM 2026 · Best Paper Award</span>
                             </li>
                             <li class="rec">
                                 <h4 class="rec__title">Structural Representation Learning for Remote Homology Detection
@@ -1075,27 +1091,27 @@
                         <h3 class="recognition__head recognition__head--spaced">Presentations</h3>
                         <ul class="recognition__list">
                             <li class="rec">
+                                <h4 class="rec__title">Oral presentation</h4>
+                                <p class="rec__meta">Remote homology detection research, CSBW 2026 (IEEE BIBM 2026), Dallas, TX</p><span class="rec__date">December 2026</span>
+                            </li>
+                            <li class="rec">
                                 <h4 class="rec__title">Poster presentation</h4>
                                 <p class="rec__meta">Satellite-based plankton research, Student Undergraduate Research
                                     Conference (SURC)</p><span class="rec__date">July 2026</span>
                             </li>
-                            <li class="rec">
-                                <h4 class="rec__title">Oral presentation</h4>
-                                <p class="rec__meta">Remote homology detection research, CSBW 2026 (IEEE BIBM 2026), Dallas, TX</p><span class="rec__date">December 2026</span>
-                            </li>
                         </ul>
                     </div>
                     <div class="recognition__col">
-                        <h3 class="recognition__head">Honors <span class="recognition__count">4</span></h3>
+                        <h3 class="recognition__head">Honors <span class="recognition__count">5</span></h3>
                         <ul class="recognition__list">
                             <li class="rec">
-                                <h4 class="rec__title">Best Paper Award</h4>
-                                <p class="rec__meta">CSBW 2026, co-located with IEEE BIBM 2026, for CoVaFold</p><span
+                                <h4 class="rec__title">Best Paper Honorable Mention</h4>
+                                <p class="rec__meta">IEEE BigData 2026 Undergraduate and REU Consortium, for my first-author paper · <a href="https://lnkd.in/p/gk5tK9JP" target="_blank" rel="noopener">announcement</a></p><span
                                     class="rec__date">December 2026</span>
                             </li>
                             <li class="rec">
-                                <h4 class="rec__title">Best Paper Honorable Mention</h4>
-                                <p class="rec__meta">IEEE BigData 2026 Undergraduate and REU Consortium</p><span
+                                <h4 class="rec__title">Best Paper Award</h4>
+                                <p class="rec__meta">CSBW 2026, co-located with IEEE BIBM 2026, for CoVaFold</p><span
                                     class="rec__date">December 2026</span>
                             </li>
                             <li class="rec">

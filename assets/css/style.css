@@ -509,23 +509,30 @@ a:hover { text-decoration-color: var(--rose); }
 .initiative {
     height: 100%;
     border-top: 3px solid var(--mustard);
-    padding-top: 1.25rem;
+    padding-top: 1.5rem;
 }
-.initiative__role { font-size: var(--step--1); font-weight: 600; color: var(--mustard); margin-bottom: 0.4rem; }
+.initiative__role { font-size: var(--step--1); font-weight: 600; color: var(--mustard); margin-bottom: 0.5rem; }
 .initiative__title { font-family: var(--display); font-size: var(--step-2); line-height: 1.1; margin-bottom: 0.75rem; }
-.initiative__summary { margin: 0 0 1rem; line-height: 1.55; }
+.initiative__summary { margin: 0 0 1.5rem; line-height: 1.65; }
 .initiative__points { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(241, 242, 236, 0.18); }
 .initiative__points li {
-    position: relative; padding: 0.55rem 0 0.55rem 1.1rem;
+    position: relative; padding: 0.8rem 0 0.8rem 1.2rem;
     border-bottom: 1px solid rgba(241, 242, 236, 0.12);
     font-size: var(--step--1); line-height: 1.45; color: rgba(241, 242, 236, 0.82);
 }
 .initiative__points li::before {
-    content: ""; position: absolute; left: 0; top: 1.05em;
+    content: ""; position: absolute; left: 0; top: 1.3rem;
     width: 0.45rem; height: 0.45rem; background: var(--mustard); transform: rotate(45deg);
 }
 .initiative__points strong { color: var(--mustard); font-weight: 600; }
-.initiative__sub { font-size: var(--step--1); font-style: italic; opacity: 0.85; margin-top: -0.4rem; }
+.initiative__sub { font-size: var(--step--1); font-style: italic; opacity: 0.85; margin: -0.4rem 0 1.1rem; line-height: 1.5; }
+
+/* When cards sit side by side, reserve the same height for the subtitle and summary
+   so the bullet lists start on one line across all cards. */
+@media (min-width: 561px) {
+    .initiative__sub { min-height: 3em; }
+    .initiative__summary { min-height: calc(4 * 1.65em); }
+}
 
 /* ---------- art ---------- */
 .art__head {
@@ -678,5 +685,21 @@ a:hover { text-decoration-color: var(--rose); }
     padding: 0.75rem;
 }
 /* project titles that link to a project page */
-.project__title a { color: inherit; text-decoration: none; }
-.project__title a:hover { color: var(--rose); text-decoration: underline; text-decoration-thickness: 2px; }
+.project__title a {
+    color: var(--forest); text-decoration: underline; text-decoration-color: var(--mustard);
+    text-decoration-thickness: 2px; text-underline-offset: 0.18em;
+}
+.project__title a:hover { color: var(--rose); text-decoration-color: var(--rose); }
+
+/* Organization names in the Leadership cards link to their websites:
+   mustard underline on the dark background so they read as clickable. */
+.initiative__title a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--mustard);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.15em;
+}
+.initiative__title a:hover { color: var(--mustard); }
+.initiative__press { margin: 0.9rem 0 0; font-size: var(--step--1); color: rgba(241, 242, 236, 0.75); }
+.initiative__press a { color: var(--mustard); }
